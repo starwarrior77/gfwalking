@@ -1,0 +1,6 @@
+/build
+# secrets & keys
+/google-services.json
+/src/main/res/values/secrets.xml
+*.keystore
+*.jks

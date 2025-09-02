@@ -1,0 +1,113 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/beige">
+
+    <!-- 첫 번째 버튼 -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginBottom="16dp">
+
+        <ImageButton
+            android:id="@+id/image_button_first_floor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/brown" />
+
+        <TextView
+            android:id="@+id/text_first_floor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="음악 스트리밍"
+            android:textColor="#040404"
+            android:textSize="32sp"
+            android:fontFamily="@font/scdream9"
+            android:gravity="center" />
+    </RelativeLayout>
+
+    <!-- 두 번째 버튼 -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginBottom="16dp">
+
+        <ImageButton
+            android:id="@+id/image_button_second_floor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/brown" />
+
+        <TextView
+            android:id="@+id/text_second_floor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="인터벌 운동"
+            android:textColor="#040404"
+            android:textSize="32sp"
+            android:fontFamily="@font/scdream9"
+            android:gravity="center" />
+    </RelativeLayout>
+
+    <!-- 세 번째 버튼 -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginBottom="16dp">
+
+        <ImageButton
+            android:id="@+id/image_button_third_floor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/brown" />
+
+        <TextView
+            android:id="@+id/text_third_floor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="음악 추천"
+            android:textColor="#040404"
+            android:textSize="32sp"
+            android:fontFamily="@font/scdream9"
+            android:gravity="center" />
+    </RelativeLayout>
+
+    <!-- 네 번째 버튼 -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginBottom="16dp">
+
+        <ImageButton
+            android:id="@+id/image_button_last_floor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/brown" />
+
+        <TextView
+            android:id="@+id/text_last_floor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="음악 업로드"
+            android:textColor="#040404"
+            android:textSize="32sp"
+            android:fontFamily="@font/scdream9"
+            android:gravity="center" />
+    </RelativeLayout>
+
+    <!-- 이미지 추가 -->
+    <ImageView
+        android:id="@+id/image_view_additional"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/music_ki2" />
+
+</LinearLayout>

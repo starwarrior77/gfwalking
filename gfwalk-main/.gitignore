@@ -1,0 +1,30 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# 민감한 설정 파일들
+app/google-services.json
+app/src/main/res/values/secrets.xml
+*.keystore
+*.jks
+
+# API 키 및 보안 정보
+**/secrets/
+**/config/
+**/credentials/
+
+# 템플릿 파일들 (실제 값이 들어간 파일은 제외)
+!app/google-services.json.template
+!app/src/main/res/values/secrets.xml
